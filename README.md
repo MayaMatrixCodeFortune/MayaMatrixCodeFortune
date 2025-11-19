@@ -9,10 +9,10 @@ Aspiring Data Analyst | Product & Strategy Enthusiast | Python & SQL Beginner
  🛠️ Skills
  
    🛠️Technical
-- Python (Beginner)
+- Python 
 - SQL
 - Excel
-- Azure Databricks (Basic)
+- Azure Databricks 
 - Data Cleaning & Analysis
 
    🛠️ Tools
