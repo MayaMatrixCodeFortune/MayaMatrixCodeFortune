@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi there 👋 I'm Anushka
 
-<!--
-**MayaMatrixCodeFortune/MayaMatrixCodeFortune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | Product & Strategy Enthusiast | Python & SQL Beginner
 
-Here are some ideas to get you started:
+🌱 Currently learning Data Analytics, SQL, Python, and Azure Databricks
+📊 Interested in solving business problems using data
+🚀 Looking for opportunities in analytics, product strategy, and data engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🛠️ Skills
+ 
+   🛠️Technical
+- Python (Beginner)
+- SQL
+- Excel
+- Azure Databricks (Basic)
+- Data Cleaning & Analysis
+
+   🛠️ Tools
+- Git & GitHub
+- Jupyter Notebook
+- VS Code
+- Power BI / Tableau
+
